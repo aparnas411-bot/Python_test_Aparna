@@ -11,3 +11,4 @@ Then I check out the cart
 And fill the customer details as "Jane" "Stone" "223322"
 Then I verify order and finish the order
 
+
