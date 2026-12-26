@@ -38,8 +38,14 @@ def checkout_cart(page:Page):
 @then('I login to the application with the credentials')
 def enter_login_details(page:Page,test_data):
     saucedemo_obj=SauceDemo(page)
-    saucedemo_obj.login(test_data["username"],test_data["password"])    
+    saucedemo_obj.login(test_data["username"],test_data["password"])
 
+@then('I login to the application with the csv credentials')
+def enter_csv_login_details(page:Page, csv_data):
+    saucedemo_obj = SauceDemo(page)
+    saucedemo_obj.login(csv_data["username"], csv_data["password"])
 
-
-       
+@then('I login to the application with the json credentials')
+def enter_json_login_details(page:Page, json_data):
+    saucedemo_obj = SauceDemo(page)
+    saucedemo_obj.login(json_data["username"], json_data["password"])
