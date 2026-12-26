@@ -8,5 +8,5 @@ from steps.download_steps import *
 from steps.drag_drop_steps import *
 from steps.mouserover_steps import *
 from steps.alerts_steps import *
-from utils.excel_rewrite import read_excel
-scenarios("../features/browser_actions.feature")
+
+scenarios("../feature/browser_actions.feature")

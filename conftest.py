@@ -1,7 +1,6 @@
 import pytest
-@pytest.fixture
-    # params=read_excel(),
-    # ids=lambda data: data["username"]
+from utils.excel_rewrite import read_excel
 
+@pytest.fixture
 def test_data(request):
     return request.param

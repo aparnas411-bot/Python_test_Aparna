@@ -13,6 +13,7 @@ idna==3.20
 iniconfig==2.3.0
 Mako==1.4.3
 MarkupSafe==3.0.3
+openpyxl==3.1.5
 packaging==26.3
 parse==1.22.2
 parse_type==0.6.6
