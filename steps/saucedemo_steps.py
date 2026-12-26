@@ -35,6 +35,11 @@ def checkout_cart(page:Page):
     checkout_obj = SauceDemo(page) 
     checkout_obj.checkout_c()
 
+@then('I login to the application with the credentials')
+def enter_login_details(page:Page,test_data):
+    saucedemo_obj=SauceDemo(page)
+    saucedemo_obj.login(test_data["username"],test_data["password"])    
+
 
 
        
