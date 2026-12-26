@@ -1,0 +1,36 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Pytest
+.pytest_cache/
+pytestdebug.log
+pytest-report.html
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded files (auto-generated during test runs)
+Download/*.jpeg
+Download/*.jpg
+Download/*.png
+Download/*.pdf
+!Download/.gitkeep
+
+# Screenshots (auto-generated)
+Screenshot/*.png
+Screenshot/*.jpg
+!Screenshot/.gitkeep
+
+# IDE
+.vscode/
+.idea/

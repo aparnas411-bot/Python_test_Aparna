@@ -28,7 +28,6 @@ class TextBox:
         self.permenantAddress.press("Control+V")
         self.fullname.focus()
         self.fullname.blur()
-        self.page.pause()
 
     def read_text(self):
         value = self.permenantAddress.input_value()

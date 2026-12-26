@@ -9,7 +9,6 @@ class Download:
         self.upload_file=page.locator("[id=\"uploadFile\"]")
     def upload_item(self,path):
         self.upload_file.set_input_files(path)
-        self.page.pause()
     def download_file(self):
         # I'm expecting a file download so the expect_download() is a listener.CWhen download happenes, the all info will be stored in download_info variable
         with self.page.expect_download() as download_info:

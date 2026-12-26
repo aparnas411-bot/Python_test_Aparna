@@ -26,18 +26,13 @@ class Registration:
     def select_radio(self):
         self.gender_male.check()
         self.submit_btn.scroll_into_view_if_needed()
-        self.page.pause()
         
     def select_checkbox(self):
         self.sports.check()
-        self.page.pause()
 
     def select_dropdown(self):
-        self.page.pause()
-        # self.state.select_option(value) 
         self.state.click(force=True)
         self.state_value.click(force=True)
-        self.page.pause()
 
            
 
