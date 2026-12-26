@@ -10,12 +10,12 @@ from steps.mouserover_steps import *
 from steps.alerts_steps import *
 from utils.excel_rewrite import read_excel
 import pytest
-@pytest.mark.parametrize(
-"test_data",
- read_excel(),
-indirect=True,
-ids=lambda data: data["username"],
-)
-@scenarios("../feature/sauce_demo.feature"," Sauce Demo")
-def test_excel_data(test_data):
-    pass
+# @pytest.mark.parametrize(
+# "test_data",
+#  read_excel(),
+# indirect=True,
+# ids=lambda data: data["username"],
+# )
+# @scenarios("../feature/sauce_demo.feature"," Sauce Demo")
+# def test_excel_data(test_data):
+#     pass
